@@ -1,0 +1,7 @@
+Model,0_f1-score_base,0_precision_base,0_recall_base,1_f1-score_base,1_precision_base,1_recall_base,0_f1-score_tuned,0_precision_tuned,0_recall_tuned,1_f1-score_tuned,1_precision_tuned,1_recall_tuned
+Decision Tree,0.82,0.95,0.72,0.45,0.32,0.77,0.82,0.95,0.72,0.45,0.32,0.77
+Random Forest,0.81,0.95,0.71,0.45,0.32,0.78,0.81,0.95,0.71,0.45,0.32,0.78
+BernoulliNB,0.82,0.94,0.72,0.45,0.32,0.75,0.82,0.94,0.72,0.45,0.32,0.75
+XGBoost,0.81,0.95,0.71,0.45,0.31,0.78,0.81,0.95,0.71,0.45,0.32,0.78
+KNN,0.81,0.94,0.71,0.42,0.3,0.72,0.81,0.94,0.72,0.43,0.31,0.73
+DNN,0.87,0.92,0.83,0.47,0.38,0.6,0.85,0.93,0.77,0.46,0.34,0.69
